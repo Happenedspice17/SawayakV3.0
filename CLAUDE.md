@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 ## Qué es
 Robot FRC Sawayak V3.0 (2023): proyecto WPILib Java con `TimedRobot`, chasis diferencial de 4 SPARK MAX (CAN 1–4, brushed) y arcade drive con Xbox. Archivado; la rama `Tankdrive` apunta al mismo commit que `main`.
